@@ -7,7 +7,7 @@ import PageObjects.LoginPage;
 
 public class LoginPageTestCase extends BaseTestCase {
 	
-	@Test
+	@Test(priority = 1)
 	public void testValidLogin() {
 		LoginPage loginPage = new LoginPage(driver);
 		loginPage.setUsernameField();
