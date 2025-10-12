@@ -1,58 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-10T14:34:33 EDT" name="Default suite" finished-at="2025-10-10T14:34:46 EDT" duration-ms="13008">
+  <suite started-at="2025-10-11T21:45:35 EDT" name="Default suite" finished-at="2025-10-11T21:45:46 EDT" duration-ms="11671">
     <groups>
     </groups>
-    <test started-at="2025-10-10T14:34:33 EDT" name="Default test" finished-at="2025-10-10T14:34:46 EDT" duration-ms="13008">
-      <class name="TestCases.TrasnferFundsTestCase">
-        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.TrasnferFundsTestCase@b2c9a9c]" started-at="2025-10-10T14:34:33 EDT" name="setup" finished-at="2025-10-10T14:34:37 EDT" duration-ms="3814" status="PASS">
+    <test started-at="2025-10-11T21:45:35 EDT" name="Default test" finished-at="2025-10-11T21:45:46 EDT" duration-ms="11671">
+      <class name="TestCases.LoginPageTestCase">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.LoginPageTestCase@4c178a76]" started-at="2025-10-11T21:45:35 EDT" name="setup" finished-at="2025-10-11T21:45:41 EDT" duration-ms="6601" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testTransferFunds()[pri:0, instance:TestCases.TrasnferFundsTestCase@b2c9a9c]" started-at="2025-10-10T14:34:37 EDT" name="testTransferFunds" finished-at="2025-10-10T14:34:46 EDT" duration-ms="8977" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchSessionException">
+        <test-method signature="testInvalidLogin()[pri:0, instance:TestCases.LoginPageTestCase@4c178a76]" started-at="2025-10-11T21:45:41 EDT" name="testInvalidLogin" finished-at="2025-10-11T21:45:43 EDT" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.LoginPageTestCase@4c178a76]" started-at="2025-10-11T21:45:43 EDT" name="teardown" finished-at="2025-10-11T21:45:43 EDT" duration-ms="275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestCases.LoginPageTestCase@4c178a76]" started-at="2025-10-11T21:45:43 EDT" name="setup" finished-at="2025-10-11T21:45:45 EDT" duration-ms="2503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testValidLogin()[pri:1, instance:TestCases.LoginPageTestCase@4c178a76]" started-at="2025-10-11T21:45:45 EDT" name="testValidLogin" finished-at="2025-10-11T21:45:46 EDT" duration-ms="818" status="FAIL">
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[invalid session id: session deleted as the browser has closed the connection
-from disconnected: unable to send message to renderer
-  (Session info: chrome=141.0.7390.55)
-Build info: version: '4.34.0', revision: '707dcb4246*'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [d11b28ad2f7ce57a3df36341953a502d, findElement {value=//input[@id='amount'], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\jaswa\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64760}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64760/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: d11b28ad2f7ce57a3df36341953a502d]]>
+              <![CDATA[Login failed or unexpected page title. expected [ParaBank | Accounts Overview] but found [ParaBank | Error]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
-from disconnected: unable to send message to renderer
-  (Session info: chrome=141.0.7390.55)
-Build info: version: '4.34.0', revision: '707dcb4246*'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [d11b28ad2f7ce57a3df36341953a502d, findElement {value=//input[@id='amount'], using=xpath}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.55, chrome: {chromedriverVersion: 141.0.7390.76 (d6fcfbb51aac..., userDataDir: C:\Users\jaswa\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64760}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64760/devtoo..., se:cdpVersion: 141.0.7390.55, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: d11b28ad2f7ce57a3df36341953a502d
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy12.sendKeys(Unknown Source)
-at PageObjects.TransferFunds.enterAmount(TransferFunds.java:31)
-at TestCases.TrasnferFundsTestCase.testTransferFunds(TrasnferFundsTestCase.java:24)
+              <![CDATA[java.lang.AssertionError: Login failed or unexpected page title. expected [ParaBank | Accounts Overview] but found [ParaBank | Error]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at TestCases.LoginPageTestCase.testValidLogin(LoginPageTestCase.java:20)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -81,15 +64,15 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testTransferFunds -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.TrasnferFundsTestCase@b2c9a9c]" started-at="2025-10-10T14:34:46 EDT" name="teardown" finished-at="2025-10-10T14:34:46 EDT" duration-ms="134" status="PASS">
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.LoginPageTestCase@4c178a76]" started-at="2025-10-11T21:45:46 EDT" name="teardown" finished-at="2025-10-11T21:45:46 EDT" duration-ms="271" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-      </class> <!-- TestCases.TrasnferFundsTestCase -->
+      </class> <!-- TestCases.LoginPageTestCase -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
